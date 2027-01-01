@@ -21,7 +21,7 @@
 // SOFTWARE.
 
 // Converted from Go source: "emitterc.go" in module go.yaml.in/yaml/v3@v3.0.5.
-// Modified from the original by conversion to C# with go2cs 1.26.12.2.
+// Modified from the original by conversion to C# with go2cs 1.26.12.3.
 
 namespace go.go.yaml.@in.yaml.v3;
 
